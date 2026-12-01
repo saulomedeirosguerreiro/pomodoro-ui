@@ -20,6 +20,12 @@
       "title": "BudAI no Instagram",
       "description": "Acompanhe novidades, tutoriais e ofertas do BudAI",
       "cta": "Seguir no Instagram"
+    },
+    "tera": {
+      "label": "Tech Company",
+      "title": "TERA",
+      "description": "Tecnologia, criatividade e fabricação para transformar ideias em produtos",
+      "cta": "Conhecer a TERA"
     }
   }
 }

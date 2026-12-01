@@ -4,6 +4,7 @@ const ICON_BACKGROUND: Record<PromoKind, string> = {
   youtube: '#d93a3a',
   instagram: 'linear-gradient(135deg, #d93a8c, #a23ad9)',
   app: '#2a9d8f',
+  tera: '#0A1633',
 }
 
 interface PromoIconProps {
@@ -35,6 +36,13 @@ export function PromoIcon({ kind, size = 44 }: PromoIconProps) {
         <svg width={size * 0.5} height={size * 0.5} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round">
           <rect x="6" y="2" width="12" height="20" rx="3" />
           <path d="M11 18h2" />
+        </svg>
+      )}
+      {kind === 'tera' && (
+        <svg width={size} height={size} viewBox="0 0 120 120">
+          <rect x="30" y="32" width="60" height="18" fill="#FFFFFF" />
+          <rect x="51" y="32" width="18" height="40" fill="#FFFFFF" />
+          <rect x="51" y="72" width="18" height="18" fill="#2EE6B0" />
         </svg>
       )}
     </div>

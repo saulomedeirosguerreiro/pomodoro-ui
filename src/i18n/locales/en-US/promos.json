@@ -20,6 +20,12 @@
       "title": "BudAI on Instagram",
       "description": "Finance tips in the feed and stories",
       "cta": "Follow on Instagram"
+    },
+    "tera": {
+      "label": "Tech Company",
+      "title": "TERA",
+      "description": "Technology, creativity and manufacturing turning ideas into products",
+      "cta": "Discover TERA"
     }
   }
 }
