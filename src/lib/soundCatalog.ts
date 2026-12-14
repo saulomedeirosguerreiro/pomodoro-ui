@@ -22,6 +22,7 @@ import violao from '../assets/lofi-covers/21-violao.svg'
 import jardimChuvoso from '../assets/lofi-covers/22-jardim-chuvoso.svg'
 import telaRetro from '../assets/lofi-covers/23-tela-retro.svg'
 import cadernoDeEsbocos from '../assets/lofi-covers/24-caderno-de-esbocos.svg'
+import casinhaAoEntardecer from '../assets/lofi-covers/25-casinha-ao-entardecer.svg'
 
 export interface LofiTrackMeta {
   title: string
@@ -33,7 +34,7 @@ export interface LofiTrackMeta {
 }
 
 /**
- * 24 faixas lo-fi reais (licença Pixabay Content License — uso livre, atribuição não obrigatória,
+ * 25 faixas lo-fi reais (licença Pixabay Content License — uso livre, atribuição não obrigatória,
  * crédito exibido mesmo assim por transparência com quem ouve), arquivos em
  * `public/audio/lofi/<arquivo>`, baixados manualmente de https://pixabay.com/pt/music/search/lofi/
  * (US-57 RN-01 — débito do README resolvido para lo-fi; o ambiente sonoro continua como placeholder).
@@ -182,5 +183,11 @@ export const LOFI_TRACKS: readonly LofiTrackMeta[] = [
     src: '/audio/lofi/turning_pages-elmx27s-sunny-desk-piano-lofi-462747.mp3',
     credit: 'Turning Pages · Pixabay',
     cover: luminariaDeMesa,
+  },
+  {
+    title: 'Lofi House',
+    src: '/audio/lofi/zephiramusic-lofi-house-611107.mp3',
+    credit: 'ZephiraMusic · Pixabay',
+    cover: casinhaAoEntardecer,
   },
 ]
